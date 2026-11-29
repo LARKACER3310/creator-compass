@@ -1,0 +1,11 @@
+{
+  "name": "creator-compass",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test scripts/engine.test.mjs scripts/radar.test.mjs"
+  }
+}
